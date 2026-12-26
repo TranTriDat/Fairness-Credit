@@ -1,0 +1,15 @@
+# Text files are stored with LF in the repo; git picks the line ending on checkout.
+* text=auto
+
+# Result tables are kept byte for byte as the pipeline writes them (LF), so a
+# fresh clone on any OS matches a rerun of run_all.py exactly.
+*.csv -text
+
+# Binary files: never convert line endings or show text diffs.
+*.png    binary
+*.jpg    binary
+*.pptx   binary
+*.pdf    binary
+*.xls    binary
+*.zip    binary
+*.joblib binary

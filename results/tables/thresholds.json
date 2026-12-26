@@ -1,0 +1,11 @@
+{
+  "dummy_aware": 0.01,
+  "logreg_aware": 0.43,
+  "hgb_aware": 0.38,
+  "mlp_aware": 0.38,
+  "dummy_unaware": 0.01,
+  "logreg_unaware": 0.385,
+  "hgb_unaware": 0.355,
+  "mlp_unaware": 0.39,
+  "_main_model": "hgb"
+}

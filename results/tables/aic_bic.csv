@@ -1,0 +1,4 @@
+logistic_variant,n_params,log_likelihood,AIC,BIC,dAIC,dBIC
+raw_aware,45,-10468.5,21026.9,21390.8,71.7,0.0
+aware,61,-10416.6,20955.3,21448.5,0.0,57.7
+unaware,59,-10424.0,20966.1,21443.1,10.8,52.3

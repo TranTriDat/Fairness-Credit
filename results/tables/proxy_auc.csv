@@ -1,0 +1,7 @@
+predictors,target,auc_mean,auc_sd
+financial_only,female,0.5923,0.0075
+financial_only,age<=25,0.773,0.0092
+financial_only,age>40,0.5551,0.0091
+unaware_inputs,female,0.6041,0.0081
+unaware_inputs,age<=25,0.846,0.0056
+unaware_inputs,age>40,0.7531,0.0084

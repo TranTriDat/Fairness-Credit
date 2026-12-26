@@ -1,0 +1,40 @@
+file,kind,stage,report_section,slide,shows,exists
+dataset_summary.csv,table,A1,3.1,4,"rows, columns, default rate, source",True
+data_dictionary.csv,table,A1,3.1 / App.,4,"23 variables: meaning, range",True
+cleaning_log.csv,table,A2,3.2,5,each cleaning rule and rows affected,True
+split_summary.csv,table,A2,3.2,5,train/test sizes and balance,True
+base_rates.csv,table,A3,3.3,6,"default rate by group, Wilson CI, chi2",True
+fig_base_rates.png,figure,A3,3.3,6,base rates differ across groups,True
+limit_by_group.csv,table,A3,3.3,7,credit limit by group (historical bias),True
+fig_limit_by_group.png,figure,A3,3.3,7,young clients get lower limits,True
+proxy_auc.csv,table,A3,3.4,7,AUC of predicting group from other inputs,True
+proxy_importance.csv,table,A3,3.4,7,which columns act as proxies,True
+fig_proxy_auc.png,figure,A3,3.4,7,proxy strength,True
+pca_scree.csv,table,A3,3.5,backup,PCA explained variance,True
+fig_pca.png,figure,A3,3.5,backup,PCA scree + projections,True
+kmeans_silhouette.csv,table,A3,3.5,backup,k-means silhouette by k,True
+feature_table.csv,table,A4,4.1,8,engineered features and definitions,True
+feature_dimensions.csv,table,A4,3.1 / 4.1,4,dimensions after encoding,True
+cv_results.csv,table,A5,4.2,backup,"best hyper-parameters, CV PR-AUC",True
+performance.csv,table,A6,5.1,9,test metrics with bootstrap CIs,True
+model_comparison.csv,table,A6,5.1,9,paired bootstrap model differences,True
+aic_bic.csv,table,A6,5.1,backup,AIC/BIC of logistic variants,True
+odds_ratios_logreg_aware.csv,table,A6,5.1,backup,top logistic odds ratios,True
+fig_performance_aware.png,figure,A6,5.1,9,"ROC, PR, calibration",True
+fig_performance_unaware.png,figure,A6,App.,backup,"same, unaware",True
+fairness_audit.csv,table,A7,5.2,10,"fairness gaps with CIs, all models",True
+fairness_group_rates.csv,table,A7,5.2,backup,TPR/FPR/PPV per group,True
+fig_fairness_gaps.png,figure,A7,5.2,10,aware vs unaware gaps,True
+fairness_intersectional.csv,table,A7,5.2,backup,sex x age groups,True
+kleinberg_policies.csv,table,A7,5.3,11,equalising one criterion,True
+fig_kleinberg.png,figure,A7,5.3,11,"impossibility, empirically",True
+counterfactual_flip.csv,table,A7,5.2,backup,flip SEX / shift AGE,True
+mitigation_results.csv,table,A8,5.4,12,all mitigation configurations,True
+fig_pareto.png,figure,A8,5.4,12,fairness-performance frontier,True
+dp_results.csv,table,A9,5.5,13,Laplace DP error by group and epsilon,True
+fig_dp_error.png,figure,A9,5.5,13,small groups pay more for privacy,True
+robustness.csv,table,A10,6,14,claims under alternative choices,True
+robustness_summary.csv,table,A10,6,14,claims hold in k/n variants,True
+mitigation_multiseed.csv,table,A12,5.4 / 6,12,mitigation per split seed,True
+mitigation_multiseed_summary.csv,table,A12,5.4 / 6,12,"mean +- SD over seeds, paired change vs reference",True
+fig_mitigation_multiseed.png,figure,A12,5.4,12,mitigation effect over repeated splits,True

@@ -1,0 +1,10 @@
+model,intervention,decisions_changed_pct,mean_abs_score_change,max_abs_score_change
+logreg,flip SEX,3.8167,0.0235,0.0295
+logreg,AGE + 10 years,1.5,0.0077,0.0097
+logreg,AGE - 10 years (min 21),1.0833,0.0064,0.0097
+hgb,flip SEX,3.7167,0.0171,0.1262
+hgb,AGE + 10 years,3.5,0.0164,0.2901
+hgb,AGE - 10 years (min 21),5.8167,0.0307,0.2096
+mlp,flip SEX,5.1667,0.0267,0.0849
+mlp,AGE + 10 years,1.7167,0.0119,0.0661
+mlp,AGE - 10 years (min 21),1.6167,0.0098,0.0622

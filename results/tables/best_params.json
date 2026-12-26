@@ -1,0 +1,30 @@
+{
+  "dummy_aware": {},
+  "logreg_aware": {
+    "clf__C": 0.1
+  },
+  "hgb_aware": {
+    "clf__learning_rate": 0.03,
+    "clf__max_depth": 6
+  },
+  "mlp_aware": {
+    "clf__alpha": 0.01,
+    "clf__hidden_layer_sizes": [
+      32
+    ]
+  },
+  "dummy_unaware": {},
+  "logreg_unaware": {
+    "clf__C": 0.1
+  },
+  "hgb_unaware": {
+    "clf__learning_rate": 0.03,
+    "clf__max_depth": 6
+  },
+  "mlp_unaware": {
+    "clf__alpha": 0.01,
+    "clf__hidden_layer_sizes": [
+      32
+    ]
+  }
+}

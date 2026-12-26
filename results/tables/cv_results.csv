@@ -1,0 +1,9 @@
+model,feature_set,best_params,cv_pr_auc_best
+dummy,aware,{},
+logreg,aware,{'clf__C': 0.1},0.5328663571315049
+hgb,aware,"{'clf__learning_rate': 0.03, 'clf__max_depth': 6}",0.5598166124502164
+mlp,aware,"{'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (32,)}",0.5482480916002315
+dummy,unaware,{},
+logreg,unaware,{'clf__C': 0.1},0.532318845608614
+hgb,unaware,"{'clf__learning_rate': 0.03, 'clf__max_depth': 6}",0.559352031324659
+mlp,unaware,"{'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (32,)}",0.5399716385973456

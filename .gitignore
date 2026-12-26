@@ -1,0 +1,68 @@
+# ---------------------------------------------------------------- data
+# The raw UCI file is not redistributed here: download "Default of Credit Card
+# Clients" (UCI id 350) and save it as data/raw/credit_default.xls (see README).
+data/raw/*
+!data/raw/.gitkeep
+# Intermediate data and the split indices are rebuilt by run_all.py.
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# ------------------------------------------------- pipeline outputs
+# Fitted models and predictions (about 15 MB), rebuilt by run_all.py.
+# results/ (tables and figures) IS tracked: the report and slides cite it.
+artifacts/
+# Older reference results produced on Linux, kept only locally.
+results_ref/
+
+# ------------------------------------------------------------ python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.coverage
+htmlcov/
+
+# ------------------------------------------------ report (LaTeX build)
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
+report/*.bbl
+report/*.blg
+report/*.fls
+report/*.fdb_latexmk
+report/*.synctex.gz
+# Overleaf upload bundle and an old compile of it (rebuild with
+# python report/pack_overleaf.py; do not edit).
+overleaf_upload.zip
+overleaf_upload.pdf
+
+# ------------------------------------------------------------ slides
+# PowerPoint lock files while the deck is open; local node packages if
+# pptxgenjs is installed inside the repo.
+~$*
+node_modules/
+
+# ------------------------------------------------ private working notes
+# Personal notes kept out of the public repo. LLM_LOG.md stays tracked:
+# the course requires the record of LLM use.
+CLAUDE.md
+QA_PREP.md
+PROJECT_HANDOFF.md
+.claude/settings.local.json
+
+# --------------------------------------------------- secrets, editors, OS
+.env
+.env.*
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+slides/

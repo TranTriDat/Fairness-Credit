@@ -1,0 +1,9 @@
+item,value
+rows (clients),30000
+feature columns,23
+target column,default
+missing values,0
+exact duplicate rows (ignoring ID),35
+defaults (y=1),6636
+default rate,0.2212
+source,"UCI ML Repository id 350 (Yeh & Lien, 2009), Taiwan, Apr-Sep 2005"

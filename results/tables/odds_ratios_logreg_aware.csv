@@ -1,0 +1,16 @@
+feature,coef,odds_ratio
+cat__EDUCATION_4,-0.6294,0.5329
+cat__status_2_delayed,0.5069,1.6601
+cat__status_1_delayed,-0.4473,0.6393
+cat__status_1_no_consumption,0.4373,1.5486
+cat__status_1_revolving,-0.3933,0.6749
+num__n_delayed,0.3821,1.4654
+num__delay_2,-0.3667,0.693
+cat__status_3_delayed,0.3585,1.4312
+cat__status_1_paid_duly,0.3504,1.4197
+cat__status_2_no_consumption,-0.3038,0.738
+num__recent_delay,0.2952,1.3434
+num__delay_1,0.2952,1.3434
+cat__status_3_no_consumption,-0.279,0.7566
+cat__status_2_paid_duly,-0.2538,0.7758
+cat__EDUCATION_2,0.2303,1.259

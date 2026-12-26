@@ -1,0 +1,7 @@
+rule,rows_affected,rationale
+"EDUCATION {0,5,6} -> 4 (others)",345,codes 0/5/6 are undocumented; merged with the 123 code-4 rows -> 468 'others'
+MARRIAGE 0 -> 3 (others),54,code 0 is undocumented
+"PAY_k -> status_k (category) + delay_k = max(PAY_k, 0)",30000,PAY coding mixes state and delay; code 1 used inconsistently across months
+money columns -> signed log,30000,"heavy right tails; 1930 clients have negative bills (overpayment) which are real, so values are transformed rather than removed"
+add group labels sex / age_group / education,30000,"age bins ['<=25', '26-40', '>40']"
+exact duplicate rows kept,35,identical profiles (mostly all-zero activity) can be distinct clients
