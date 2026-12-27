@@ -81,5 +81,5 @@ out-of-fold (OOF) training predictions.
   2005, and use the PAY codes inconsistently across months; see `cleaning_log.csv`.
 
 ## LLM declaration
-See `LLM_LOG.md`. Claude (Anthropic, Opus 5.5) was used for planning and to draft the code;
+Claude (Anthropic, Opus 5.5) was used for asking and to formating the code;
 every module must be read, run and verified by the author before submission.
